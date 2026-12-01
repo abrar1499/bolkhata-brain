@@ -1,5 +1,5 @@
 {
- "version": 305,
+ "version": 306,
  "lessons": {
   "# @ ko diye": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
   "# @ ko diy": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
@@ -313,7 +313,8 @@
   "aj suba nashta #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Nashta\"}]",
   "family visa": "{\"calls\":[],\"reply\":\"How much did the family visa cost, and should it go under Fees & Govt?\",\"lang\":\"English\"}",
   "salary # mili": "[{\"type\":\"income\",\"amount\":\"#0\",\"item\":\"Salary\"}]",
-  "groceries #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Groceries\"}]"
+  "groceries #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Groceries\"}]",
+  "electricity bill #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"item\":\"Electricity\",\"category\":\"Bills\"}]"
  },
  "ai": true
 }
