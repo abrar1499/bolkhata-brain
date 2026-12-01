@@ -1,5 +1,5 @@
 {
- "version": 304,
+ "version": 305,
  "lessons": {
   "# @ ko diye": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
   "# @ ko diy": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
@@ -312,7 +312,8 @@
   "# car bettery": "[{\"type\":\"expense\",\"amount\":\"#0\",\"item\":\"Car battery\",\"category\":\"Transport\"}]",
   "aj suba nashta #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Nashta\"}]",
   "family visa": "{\"calls\":[],\"reply\":\"How much did the family visa cost, and should it go under Fees & Govt?\",\"lang\":\"English\"}",
-  "salary # mili": "[{\"type\":\"income\",\"amount\":\"#0\",\"item\":\"Salary\"}]"
+  "salary # mili": "[{\"type\":\"income\",\"amount\":\"#0\",\"item\":\"Salary\"}]",
+  "groceries #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Groceries\"}]"
  },
  "ai": true
 }
