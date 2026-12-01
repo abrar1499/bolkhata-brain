@@ -1,5 +1,5 @@
 {
- "version": 311,
+ "version": 312,
  "lessons": {
   "# @ ko diye": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
   "# @ ko diy": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
@@ -318,7 +318,8 @@
   "rent #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Rent\",\"item\":\"Rent\"}]",
   "salp": "{\"calls\":[],\"reply\":\"Walaikum assalam! Kya madad karun?\",\"lang\":\"English\"}",
   "electricity bil": "{\"calls\":[],\"reply\":\"How much was the electricity bill?\",\"lang\":\"English\"}",
-  "apa yang bisa kamu berikan masukan kesaya": "{\"calls\":[],\"reply\":\"Saya bisa mencatat pengeluaran, pemasukan, utang, serta membuat laporan, saldo, dan daftar transaksi.\",\"lang\":\"English\"}"
+  "apa yang bisa kamu berikan masukan kesaya": "{\"calls\":[],\"reply\":\"Saya bisa mencatat pengeluaran, pemasukan, utang, serta membuat laporan, saldo, dan daftar transaksi.\",\"lang\":\"English\"}",
+  "tambahkan pengeluaran # makan siang": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Makan siang\"}]"
  },
  "ai": true
 }
