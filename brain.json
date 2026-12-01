@@ -1,5 +1,5 @@
 {
- "version": 307,
+ "version": 308,
  "lessons": {
   "# @ ko diye": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
   "# @ ko diy": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
@@ -315,7 +315,8 @@
   "salary # mili": "[{\"type\":\"income\",\"amount\":\"#0\",\"item\":\"Salary\"}]",
   "groceries #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Groceries\"}]",
   "electricity bill #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"item\":\"Electricity\",\"category\":\"Bills\"}]",
-  "rent #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Rent\",\"item\":\"Rent\"}]"
+  "rent #": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Rent\",\"item\":\"Rent\"}]",
+  "salp": "{\"calls\":[],\"reply\":\"Walaikum assalam! Kya madad karun?\",\"lang\":\"English\"}"
  },
  "ai": true
 }
