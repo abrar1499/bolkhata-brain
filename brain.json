@@ -1,5 +1,5 @@
 {
- "version": 314,
+ "version": 315,
  "lessons": {
   "# @ ko diye": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
   "# @ ko diy": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
@@ -321,7 +321,8 @@
   "apa yang bisa kamu berikan masukan kesaya": "{\"calls\":[],\"reply\":\"Saya bisa mencatat pengeluaran, pemasukan, utang, serta membuat laporan, saldo, dan daftar transaksi.\",\"lang\":\"English\"}",
   "tambahkan pengeluaran # makan siang": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Makan siang\"}]",
   "# mobile pakage": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Mobile & Internet\",\"item\":\"Mobile package\"}]",
-  "# aj suba nashta": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Nashta\",\"note\":\"Aaj subah\"}]"
+  "# aj suba nashta": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Nashta\",\"note\":\"Aaj subah\"}]",
+  "come on messenger hospital": "{\"calls\":[],\"reply\":\"Did you mean a Hospital expense? Please tell me the amount.\",\"lang\":\"English\"}"
  },
  "ai": true
 }
