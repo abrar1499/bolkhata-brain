@@ -1,5 +1,5 @@
 {
- "version": 315,
+ "version": 316,
  "lessons": {
   "# @ ko diye": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
   "# @ ko diy": "[{\"type\":\"lent\",\"amount\":\"#0\",\"person\":\"@0\"}]",
@@ -322,7 +322,8 @@
   "tambahkan pengeluaran # makan siang": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Makan siang\"}]",
   "# mobile pakage": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Mobile & Internet\",\"item\":\"Mobile package\"}]",
   "# aj suba nashta": "[{\"type\":\"expense\",\"amount\":\"#0\",\"category\":\"Food\",\"item\":\"Nashta\",\"note\":\"Aaj subah\"}]",
-  "come on messenger hospital": "{\"calls\":[],\"reply\":\"Did you mean a Hospital expense? Please tell me the amount.\",\"lang\":\"English\"}"
+  "come on messenger hospital": "{\"calls\":[],\"reply\":\"Did you mean a Hospital expense? Please tell me the amount.\",\"lang\":\"English\"}",
+  "can you speak abasa": "{\"calls\":[],\"reply\":\"I didn't catch that. Could you repeat what you'd like me to do?\",\"lang\":\"English\"}"
  },
  "ai": true
 }
